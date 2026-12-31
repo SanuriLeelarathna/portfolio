@@ -1259,6 +1259,67 @@ img {
   font-style: italic;
 }
 
+/* HMS Project Card Additions */
+.project-thumbnail-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 1.25rem;
+  background: var(--bg-dark-secondary);
+}
+
+.project-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.hms-project-card:hover .project-thumbnail {
+  transform: scale(1.04);
+}
+
+.hms-description {
+  flex-grow: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin-bottom: 0.9rem;
+}
+
+.hms-features-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.hms-features-list {
+  gap: 0.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.hms-features-list li {
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.hms-footer {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.hms-footer .project-url-preview {
+  font-size: 0.72rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 /* --------------------------------------------------------------------------
    12. TIMELINE SECTION (EXPERIENCE & EDUCATION)
    -------------------------------------------------------------------------- */
